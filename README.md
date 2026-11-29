@@ -182,8 +182,8 @@ Before running this project, ensure you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/sagarbabu9/DevOps-CI-CD-Pipeline-project.git
-cd DevOps-CI-CD-Pipeline-project
+git clone https://github.com/sagarbabu-9/CI-CD-Pipeline-with-Jenkins-AWS-Deployment-.git
+cd CI-CD-Pipeline-with-Jenkins-AWS-Deployment-
 ```
 
 ---
